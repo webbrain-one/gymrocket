@@ -1,3 +1,5 @@
+
+
 <p align="center"><img src="images/logo.png" height="140" alt="logo"/></p>
 <h1 align="center">💪 GymRocket</h1>
 <p align="center">The open source manager app specifically designed for gymnasiums.</p>
@@ -33,7 +35,7 @@
 
 These instructions will get you a copy of the project up and running on your local machine for deployement and development.
 
-You'll need [Git](https://git-scm.com) and [Python 3.5+](https://www.python.org/downloads/) installed on your local computer.
+You'll need [Git](https://git-scm.com) and [Python 3.6+](https://www.python.org/downloads/) installed on your local computer.
 
 ```
 python@3.6 or higher
